@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anand Gupta ‒ Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* — Reset / Base — */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      background: #f7f9fc;
+      color: #333;
+    }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* — Container — */
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px 0;
+    }
+
+    /* — Header / Hero — */
+    header {
+      text-align: center;
+      padding-bottom: 40px;
+    }
+    header .name {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    header .title {
+      font-size: 1.2rem;
+      color: #555;
+    }
+    header .socials {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    header .socials a {
+      font-size: 1.8rem;
+      color: #4A90E2;
+      transition: color 0.3s;
+    }
+    header .socials a:hover {
+      color: #3578c9;
+    }
+
+    /* — About Section — */
+    #about {
+      margin-bottom: 60px;
+    }
+    #about .profile-img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #4A90E2;
+      display: block;
+      margin: 0 auto 20px;
+    }
+    #about .description {
+      font-size: 1rem;
+      color: #555;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    /* — Projects Section — */
+    #projects {
+      margin-bottom: 60px;
+    }
+    #projects h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #333;
+    }
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+    .project-item {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .project-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    .project-item h3 {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      color: #4A90E2;
+    }
+    .project-item p {
+      font-size: 0.95rem;
+      color: #666;
+    }
+    .project-item a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #3578c9;
+      font-weight: 500;
+    }
+
+    /* — Contact Section — */
+    #contact {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+    #contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+    #contact p {
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    #contact .btn-email {
+      background: #4A90E2;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    #contact .btn-email:hover {
+      background: #3578c9;
+    }
+
+    /* — Footer — */
+    footer {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    /* — Responsive — */
+    @media (max-width: 600px) {
+      header .name {
+        font-size: 2rem;
+      }
+      #projects .project-list {
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header / Hero -->
+    <header>
+      <div class="name">Anand Gupta</div>
+      <div class="title">Full-Stack Developer / Web Developer</div>
+      <div class="socials">
+        <a href="https://github.com/your-github-username" target="_blank" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/anand-gupta-b21030361" target="_blank" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com/your-twitter" target="_blank" title="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </div>
+    </header>
+
+    <!-- About / Bio -->
+    <section id="about">
+      <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img" />
+      <p class="description">
+        Hi, I’m Anand Gupta — a passionate full-stack developer based in India. I build scalable web applications, solve complex problems, and contribute
+        to open-source. I love learning new technologies, collaborating on meaningful projects, and helping others through code.
+      </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project-item">
+          <h3>Project One</h3>
+          <p>A web app made with HTML, CSS and JavaScript to do XYZ. Describes what it does.</p>
+          <a href="#" target="_blank">View on GitHub →</a>
+        </div>
+        <div class="project-item">
+          <h3>Project Two</h3>
+          <p>A REST API built using Node.js and Express. Describe the features.</p>
+          <a href="#" target="_blank">View on GitHub →</a>
+        </div>
+        <div class="project-item">
+          <h3>Project Three</h3>
+          <p>A small React project, maybe a To-Do app or blog. Describe what you built.</p>
+          <a href="#" target="_blank">View on GitHub →</a>
+        </div>
+        <!-- Add more project items as needed -->
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>If you’d like to work together or just want to say hi, feel free to drop me a message.</p>
+      <a href="mailto:your.email@example.com" class="btn-email">Send Email</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      &copy; 2025 Anand Gupta ‒ All rights reserved
+    </footer>
+
+  </div>
+</body>
+</html>
